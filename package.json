@@ -1,0 +1,10 @@
+{
+  "name": "@docsy/hugo-gh-installer",
+  "version": "0.1.0",
+  "description": "Installs a named Hugo version by fetching it from Hugo's GitHub releases",
+  "license": "Apache-2.0",
+  "repository": "github:docsy/hugo-gh-installer",
+  "engines": {
+    "node": ">=26"
+  }
+}
