@@ -40,6 +40,6 @@ With `--no`, npx never installs the package: it runs a copy that is already
 installed, or the call fails.
 
 Installing Hugo needs the system's `tar` (and `pkgutil` on macOS), and the
-package supports Node.js 26 or later.
+package requires Node.js 26 or later.
 
 [Hugo]: https://gohugo.io
